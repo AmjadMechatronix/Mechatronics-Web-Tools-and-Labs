@@ -1,0 +1,54 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets & Local Databases
+.env
+.env.*
+*.key
+*.pem
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Node / Web
+node_modules/
+.next/
+dist/
+out/
+*.tsbuildinfo
+
+# Build & Binary Artifacts
+build/
+*.exe
+*.dll
+*.pyd
+*.pkg
+*.toc
+*.pyz
+*.qm
+*.o
+*.elf
+*.hex
+*.bin
+*.mpy
+*.pt
+*.log
+*.bak
